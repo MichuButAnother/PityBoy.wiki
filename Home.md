@@ -21,3 +21,8 @@ key(k)        - returns true when key is pressed (0-7)
 halt()        - halts PityBoy
 exit()        - exit
 ```
+
+### Project folder structure:
+`code.lua` Not created by default. Entire script is called once on launch and every frame (60 per second) function `code()` is called
+`sprites.pit` Sprites file, First 6 bytes is header and version
+`map0-3.pit` Maps, First 6 bytes is header and version
