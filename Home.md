@@ -1,5 +1,7 @@
 # Welcome to the PityBoy wiki!
 
+Feel to free expanding this wiki!
+
 ### API:
 ```
 log(any text) - writes text to console/stdout
