@@ -2,7 +2,7 @@
 
 Feel to free expanding this wiki!
 
-### API:
+### Syntax:
 ```
 log(any text) - writes text to console/stdout
 time()        - returns elapsed time in milliseconds from start
