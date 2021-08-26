@@ -30,10 +30,10 @@ Q (In Code 6) - Select Button
 E (In Code 7) - Start Button
 ```
 
-## DPad Definitions
+## D-Pad Definitions
 
 ```
-Arrows to control the DPad,
+Arrows to control the D-Pad,
 UP (In code 2)
 DOWN (In code 3)
 LEFT (In code 4)
