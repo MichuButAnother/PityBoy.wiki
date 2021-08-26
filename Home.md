@@ -14,7 +14,7 @@ setmapd(bool) - sets map visibility on screen
 getmapd()     - returns map visibility
 setmapi(i)    - sets current visible map (0-3)
 getmapi()     - returns current visible map (0-3)
-setmap(x,y,sprite) - sets map cell to 'c' (0-255)
+setmap(x,y,sprite) - sets map cell at x,y to sprite (0-255)
 getmap(x,y)   - returns map cell (0-255)
 sprite(sp,x,y,transparency,scale,flip) - displays sprite at x,y, Transparency is color that will be transparent
 key(k)        - returns true when key is pressed (0-7)
