@@ -22,7 +22,7 @@ halt()        - halts PityBoy
 exit()        - exit
 ```
 
-## Key() function Definitions
+### Key() function Definitions
 | Keyboard  | PityBoy | Key() code |
 | --- | --- | --- |
 |X     | A Button | 0
